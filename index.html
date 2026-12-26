@@ -535,7 +535,7 @@
     }
 
     /* calculator button */
-    .calc-fab{position:absolute;top:7.5rem;right:max(2rem,calc((100vw - 1100px)/2 + 1rem));z-index:5;display:inline-flex;align-items:center;gap:.55rem;padding:.65rem 1.1rem .65rem .85rem;border:1px solid var(--c-or);border-radius:999px;color:var(--ink);background:rgba(8,12,21,.55);backdrop-filter:blur(6px);font:600 .85rem 'DM Sans',sans-serif;text-decoration:none;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s}
+    .calc-fab{position:absolute;top:7.5rem;right:max(2rem,calc((100vw - 1100px)/2 + 1rem));z-index:5;display:inline-flex;align-items:center;gap:.55rem;padding:.65rem 1.1rem .65rem .85rem;border:1px solid var(--c-or);border-radius:999px;color:var(--ink);background:var(--card);font:600 .85rem 'DM Sans',sans-serif;text-decoration:none;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s,color .25s}
     .calc-fab::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-120%)}
     .calc-ico{width:1.35rem;height:1.35rem;color:var(--c-or);transition:transform .3s cubic-bezier(.2,.8,.2,1),color .25s}
     .calc-fab:focus-visible{outline:2px solid var(--c-cy);outline-offset:3px}
@@ -550,7 +550,7 @@
     }
     .calc-fab:active{transform:translateY(0) scale(.97)}
     @keyframes calcKey{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(1.2px)}}
-    @media (max-width:768px){.calc-fab{top:5.6rem;right:1.25rem;padding:.55rem .9rem .55rem .7rem}}
+    @media (max-width:768px){.calc-fab{top:5.4rem;right:1.25rem;padding:.55rem .9rem .55rem .7rem}#hero{padding-top:10.5rem}}
   </style>
   <noscript><style>.reveal,h1,.hero-tag,.hero-alias,.hero-bio,.hero-actions,.hero-scroll{opacity:1!important;transform:none!important}#intro-overlay{display:none}</style></noscript>
 </head>
@@ -597,8 +597,8 @@
       <li class="hide-mobile"><a href="#about">About</a></li>
       <li class="hide-mobile"><a href="#skills">Skills</a></li>
       <li class="hide-mobile"><a href="#projects">Projects</a></li>
-      <li><a href="interests.html">Interests</a></li>
-      <li><a href="calculator.html">Calculator</a></li>
+      <li class="hide-mobile"><a href="interests.html">Interests</a></li>
+      <li class="hide-mobile"><a href="calculator.html">Calculator</a></li>
       <li class="hide-mobile"><a href="#contact">Contact</a></li>
       <!-- CLOCK IN NAV -->
       <li class="hide-mobile">
@@ -1223,7 +1223,7 @@ document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
       /* Name */
       if(elapsed>PHASE_NAME){
         document.getElementById('introLabel').classList.add('show');
-        document.getElementById('introLabel').textContent='// BOOTING: SHEIKH ZAYED v1.26.58';
+        document.getElementById('introLabel').textContent='// BOOTING: SHEIKH ZAYED v1.26.59';
         const np=Math.min(1,(elapsed-PHASE_NAME)/1.2);
         chars.forEach((c,i)=>{ if(i<Math.floor(np*chars.length)) c.classList.add('visible'); });
         if(np>=1) document.getElementById('introTag').classList.add('show');
