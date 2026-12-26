@@ -54,6 +54,22 @@ button:focus-visible{outline:2px solid #ffb257;outline-offset:2px}
 .c small{color:#ffae4a}
 #cr{color:#8b8e98}
 button.fl{color:#8b8e98;background:none;box-shadow:none}
+
+/* phone stability: no 3D layers, no backdrop blur, no filter on every key */
+#card{perspective:none!important}
+#flip{transform-style:flat!important;transform:none!important;transition:none!important;transform-origin:50% 50%}
+.side{display:none!important}
+#dev,#back{backface-visibility:visible!important;-webkit-backface-visibility:visible!important}
+#back{transform:none!important;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+#dev{transition:opacity .25s,visibility .25s}
+#flip.on #back{opacity:1;visibility:visible}
+#flip.on #dev{opacity:0;visibility:hidden}
+.back{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#1a1b1f!important}
+button{transition:transform .08s,box-shadow .08s!important}
+button:hover{filter:none!important}
+@media (hover:hover){button:hover{filter:brightness(1.15)!important}}
+html{-webkit-tap-highlight-color:transparent}
+button{touch-action:manipulation}
 </style>
 <a href="index.html" class="back">← Back to site</a>
 <div id="card"><div id="flip"><div id="dev"><div id="top"><div><b>RelativelyCalc</b><div style="font-size:10px;font-weight:400;color:#aab6cc">Unofficial, inspired by Casio fx-991CW</div></div><div id="sol" aria-hidden="true"></div></div><div id="lcd"><div id="st"></div><div id="in"></div><div id="out"></div></div><div id="keys"></div><button class="fl" id="fb">Click to flip for credits</button></div>
